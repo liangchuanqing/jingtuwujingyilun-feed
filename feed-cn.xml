@@ -3,7 +3,7 @@
   <channel>
     <title>净土五经一论</title>
     <link>https://archive.org/details/jingtuwujingyilun</link>
-    <atom:link href="https://ys-e.ysepan.com/v0/liangbaosuo/Aulgr4CAAwgQCkAm2fiKs/jpTMCghFRzI3MDEwMQkwOTAwMzQuOTM2NJn-h/feed-cn.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://liangchuanqing.github.io/feed-cn.xml" rel="self" type="application/rss+xml"/>
     <language>zh-cn</language>
     <description>净土宗经典读诵：无量寿经、观无量寿佛经、阿弥陀经、普贤菩萨行愿品、大势至菩萨念佛圆通章及往生论等，由真觉、真妙读诵。愿以此功德，庄严佛净土。</description>
     <itunes:author>真觉、真妙</itunes:author>
@@ -12,7 +12,7 @@
       <itunes:name>真觉</itunes:name>
       <itunes:email>liangchuanqing@gmail.com</itunes:email>
     </itunes:owner>
-    <itunes:image href="https://ys-j.ysepan.com/v0/liangbaosuo/Aulgr4CAAwgQCnwzcefgp/kZTMCghKUDI3MDEwMQgwOTEyMy44NQbdhOFw/cover.jpg"/>
+    <itunes:image href="https://raw.githubusercontent.com/liangchuanqing/jingtuwujingyilun-feed/main/cover.jpg"/>
     <itunes:category text="Religion &amp; Spirituality">
       <itunes:category text="Buddhism"/>
     </itunes:category>
@@ -23,9 +23,9 @@
       <description>地藏菩萨本愿经。注：本集为真觉授权声音合成，非原录音。</description>
       <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">jingtu-wujing-yilun-ep32</guid>
-      <enclosure url="https://ys-J.ysepan.com/v0/liangbaosuo/Aulgr4CAAwgQCkAm2fiKs/_Y7MCghKTzI2MTIzMQkwODQ0MjQuODQncYKMt/32.mp3" length="68638869" type="audio/mpeg"/>
+      <enclosure url="https://raw.githubusercontent.com/liangchuanqing/jingtuwujingyilun-feed/main/32.mp3" length="68451669" type="audio/mpeg"/>
       <itunes:author>真觉</itunes:author>
-      <itunes:duration>1:35:19</itunes:duration>
+      <itunes:duration>1:35:04</itunes:duration>
       <itunes:episode>32</itunes:episode>
       <itunes:explicit>false</itunes:explicit>
     </item>
@@ -34,7 +34,7 @@
       <description>印光大师净土法要 一函遍复 真觉读诵。读诵：真觉。</description>
       <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">jingtu-wujing-yilun-ep31</guid>
-      <enclosure url="https://ys-C.ysepan.com/v0/liangbaosuo/Aulgr4CAAwgQCkAm2fiKs/ucyPCghDUjI1MDQwNQgyMTU5MC44NAK3j186/31.mp3" length="19887680" type="audio/mpeg"/>
+      <enclosure url="https://raw.githubusercontent.com/liangchuanqing/jingtuwujingyilun-feed/main/31.mp3" length="19887680" type="audio/mpeg"/>
       <itunes:author>真觉</itunes:author>
       <itunes:duration>16:34</itunes:duration>
       <itunes:episode>31</itunes:episode>
@@ -45,7 +45,7 @@
       <description>印光大师净土法要 净业行持 真觉读诵。读诵：真觉。</description>
       <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">jingtu-wujing-yilun-ep30</guid>
-      <enclosure url="https://ys-C.ysepan.com/v0/liangbaosuo/Aulgr4CAAwgQCkAm2fiKs/usyPCghDUTI1MDQwNQgyMTU5OS44NQJFbG_3/30.mp3" length="13350276" type="audio/mpeg"/>
+      <enclosure url="https://raw.githubusercontent.com/liangchuanqing/jingtuwujingyilun-feed/main/30.mp3" length="13350276" type="audio/mpeg"/>
       <itunes:author>真觉</itunes:author>
       <itunes:duration>11:07</itunes:duration>
       <itunes:episode>30</itunes:episode>
@@ -56,7 +56,7 @@
       <description>保宁勇禅师示看经 真觉读诵。读诵：真觉。</description>
       <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">jingtu-wujing-yilun-ep29</guid>
-      <enclosure url="https://ys-C.ysepan.com/v0/liangbaosuo/Aulgr4CAAwgQCkAm2fiKs/u8yPCghDUjI1MDQwNQkyMTU5MTYuODcXRrl8Z/29.mp3" length="1603011" type="audio/mpeg"/>
+      <enclosure url="https://raw.githubusercontent.com/liangchuanqing/jingtuwujingyilun-feed/main/29.mp3" length="1603011" type="audio/mpeg"/>
       <itunes:author>真觉</itunes:author>
       <itunes:duration>1:20</itunes:duration>
       <itunes:episode>29</itunes:episode>
@@ -67,7 +67,7 @@
       <description>《修行净土法门》后序（侍郎莫 仲珪） 真觉读诵。读诵：真觉。</description>
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">jingtu-wujing-yilun-ep28</guid>
-      <enclosure url="https://ys-C.ysepan.com/v0/liangbaosuo/Aulgr4CAAwgQCkAm2fiKs/vMyPCghDUTI1MDQwNQkyMTU5MjEuODg4SFRTw/28.mp3" length="2623876" type="audio/mpeg"/>
+      <enclosure url="https://raw.githubusercontent.com/liangchuanqing/jingtuwujingyilun-feed/main/28.mp3" length="2623876" type="audio/mpeg"/>
       <itunes:author>真觉</itunes:author>
       <itunes:duration>2:11</itunes:duration>
       <itunes:episode>28</itunes:episode>
@@ -78,7 +78,7 @@
       <description>《净土五经》后附《华严经•净行品》缘起 序 真觉读诵。读诵：真觉。</description>
       <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">jingtu-wujing-yilun-ep27</guid>
-      <enclosure url="https://ys-C.ysepan.com/v0/liangbaosuo/Aulgr4CAAwgQCkAm2fiKs/vcyPCghDUjI1MDQwNQkyMTU5MjYuODkyURaXh/27.mp3" length="5614897" type="audio/mpeg"/>
+      <enclosure url="https://raw.githubusercontent.com/liangchuanqing/jingtuwujingyilun-feed/main/27.mp3" length="5614897" type="audio/mpeg"/>
       <itunes:author>真觉</itunes:author>
       <itunes:duration>4:40</itunes:duration>
       <itunes:episode>27</itunes:episode>
@@ -89,7 +89,7 @@
       <description>大慈菩萨发愿偈 真觉读诵。读诵：真觉。</description>
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">jingtu-wujing-yilun-ep26</guid>
-      <enclosure url="https://ys-C.ysepan.com/v0/liangbaosuo/Aulgr4CAAwgQCkAm2fiKs/vsyPCghDUjI1MDQwNQkyMTU5MzQuOTA1fP5dA/26.mp3" length="1269689" type="audio/mpeg"/>
+      <enclosure url="https://raw.githubusercontent.com/liangchuanqing/jingtuwujingyilun-feed/main/26.mp3" length="1269689" type="audio/mpeg"/>
       <itunes:author>真觉</itunes:author>
       <itunes:duration>1:03</itunes:duration>
       <itunes:episode>26</itunes:episode>
@@ -100,7 +100,7 @@
       <description>慈云忏主净土文 真觉读诵。读诵：真觉。</description>
       <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">jingtu-wujing-yilun-ep25</guid>
-      <enclosure url="https://ys-C.ysepan.com/v0/liangbaosuo/Aulgr4CAAwgQCkAm2fiKs/v8yPCghDUTI1MDQwNQkyMTU5NDAuOTEDGE9hI/25.mp3" length="1882521" type="audio/mpeg"/>
+      <enclosure url="https://raw.githubusercontent.com/liangchuanqing/jingtuwujingyilun-feed/main/25.mp3" length="1882521" type="audio/mpeg"/>
       <itunes:author>真觉</itunes:author>
       <itunes:duration>1:34</itunes:duration>
       <itunes:episode>25</itunes:episode>
@@ -111,7 +111,7 @@
       <description>西方发愿文 真觉读诵。读诵：真觉。</description>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">jingtu-wujing-yilun-ep24</guid>
-      <enclosure url="https://ys-C.ysepan.com/v0/liangbaosuo/Aulgr4CAAwgQCkAm2fiKs/wMyPCghDUjI1MDQwNQkyMTU5NDguOTISs9l2Z/24.mp3" length="5068415" type="audio/mpeg"/>
+      <enclosure url="https://raw.githubusercontent.com/liangchuanqing/jingtuwujingyilun-feed/main/24.mp3" length="5068415" type="audio/mpeg"/>
       <itunes:author>真觉</itunes:author>
       <itunes:duration>4:13</itunes:duration>
       <itunes:episode>24</itunes:episode>
@@ -122,7 +122,7 @@
       <description>般若波罗蜜多心经 真觉读诵。读诵：真觉。</description>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">jingtu-wujing-yilun-ep23</guid>
-      <enclosure url="https://ys-C.ysepan.com/v0/liangbaosuo/Aulgr4CAAwgQCkAm2fiKs/wcyPCghDUjI1MDQwNQkyMTU5NTYuOTMJKFhLA/23.mp3" length="2378848" type="audio/mpeg"/>
+      <enclosure url="https://raw.githubusercontent.com/liangchuanqing/jingtuwujingyilun-feed/main/23.mp3" length="2378848" type="audio/mpeg"/>
       <itunes:author>真觉</itunes:author>
       <itunes:duration>1:58</itunes:duration>
       <itunes:episode>23</itunes:episode>
@@ -133,7 +133,7 @@
       <description>《大佛顶首楞严经》四种决定清净明诲跋 真觉读诵。读诵：真觉。</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">jingtu-wujing-yilun-ep22</guid>
-      <enclosure url="https://ys-C.ysepan.com/v0/liangbaosuo/Aulgr4CAAwgQCkAm2fiKs/wsyPCghDUjI1MDQwNQgyMjAwMi45NAyDnNKd/22.mp3" length="2162031" type="audio/mpeg"/>
+      <enclosure url="https://raw.githubusercontent.com/liangchuanqing/jingtuwujingyilun-feed/main/22.mp3" length="2162031" type="audio/mpeg"/>
       <itunes:author>真觉</itunes:author>
       <itunes:duration>1:47</itunes:duration>
       <itunes:episode>22</itunes:episode>
@@ -144,7 +144,7 @@
       <description>大佛顶首楞严经卷第六•四种决定清净明诲 真觉读诵。读诵：真觉。</description>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">jingtu-wujing-yilun-ep21</guid>
-      <enclosure url="https://ys-C.ysepan.com/v0/liangbaosuo/Aulgr4CAAwgQCkAm2fiKs/w8yPCghDUTI1MDQwNQgyMjAwOS45NQz7FP8C/21.mp3" length="13592693" type="audio/mpeg"/>
+      <enclosure url="https://raw.githubusercontent.com/liangchuanqing/jingtuwujingyilun-feed/main/21.mp3" length="13592693" type="audio/mpeg"/>
       <itunes:author>真觉</itunes:author>
       <itunes:duration>11:19</itunes:duration>
       <itunes:episode>21</itunes:episode>
@@ -155,7 +155,7 @@
       <description>大方广佛华严经净行品 真觉读诵。读诵：真觉。</description>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">jingtu-wujing-yilun-ep20</guid>
-      <enclosure url="https://ys-C.ysepan.com/v0/liangbaosuo/Aulgr4CAAwgQCkAm2fiKs/xcyPCghDUTI1MDQwNQkyMjAwMTcuOTYCW8_WY/20.mp3" length="21194848" type="audio/mpeg"/>
+      <enclosure url="https://raw.githubusercontent.com/liangchuanqing/jingtuwujingyilun-feed/main/20.mp3" length="21194848" type="audio/mpeg"/>
       <itunes:author>真觉</itunes:author>
       <itunes:duration>17:39</itunes:duration>
       <itunes:episode>20</itunes:episode>
@@ -166,7 +166,7 @@
       <description>无量寿经优婆提舍愿生偈 真觉读诵。读诵：真觉。</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">jingtu-wujing-yilun-ep19</guid>
-      <enclosure url="https://ys-C.ysepan.com/v0/liangbaosuo/Aulgr4CAAwgQCkAm2fiKs/xsyPCghDUTI1MDQwNQkyMjAwMjUuOTcsdm-1X/19.mp3" length="26136693" type="audio/mpeg"/>
+      <enclosure url="https://raw.githubusercontent.com/liangchuanqing/jingtuwujingyilun-feed/main/19.mp3" length="26136693" type="audio/mpeg"/>
       <itunes:author>真觉</itunes:author>
       <itunes:duration>21:46</itunes:duration>
       <itunes:episode>19</itunes:episode>
@@ -177,7 +177,7 @@
       <description>《往生论注》序 真觉读诵。读诵：真觉。</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">jingtu-wujing-yilun-ep18</guid>
-      <enclosure url="https://ys-C.ysepan.com/v0/liangbaosuo/Aulgr4CAAwgQCkAm2fiKs/x8yPCghDUTI1MDQwNQkyMjAwMzMuOTgdsqFHw/18.mp3" length="3261787" type="audio/mpeg"/>
+      <enclosure url="https://raw.githubusercontent.com/liangchuanqing/jingtuwujingyilun-feed/main/18.mp3" length="3261787" type="audio/mpeg"/>
       <itunes:author>真觉</itunes:author>
       <itunes:duration>2:42</itunes:duration>
       <itunes:episode>18</itunes:episode>
@@ -188,7 +188,7 @@
       <description>大势至菩萨念佛圆通章 真觉读诵。读诵：真觉。</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">jingtu-wujing-yilun-ep17</guid>
-      <enclosure url="https://ys-C.ysepan.com/v0/liangbaosuo/Aulgr4CAAwgQCkAm2fiKs/ycyPCghDUTI1MDQwNQkyMjAwMzcuOTkqk0DDX/17.mp3" length="2292121" type="audio/mpeg"/>
+      <enclosure url="https://raw.githubusercontent.com/liangchuanqing/jingtuwujingyilun-feed/main/17.mp3" length="2292121" type="audio/mpeg"/>
       <itunes:author>真觉</itunes:author>
       <itunes:duration>1:54</itunes:duration>
       <itunes:episode>17</itunes:episode>
@@ -199,7 +199,7 @@
       <description>大方广佛华严经 普贤菩萨行愿品 真觉读诵。读诵：真觉。</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">jingtu-wujing-yilun-ep16</guid>
-      <enclosure url="https://ys-C.ysepan.com/v0/liangbaosuo/Aulgr4CAAwgQCkAm2fiKs/ysyPCghDUTI1MDQwNQoyMjAwNDEuMTAwbZVAJl/16.mp3" length="35577346" type="audio/mpeg"/>
+      <enclosure url="https://raw.githubusercontent.com/liangchuanqing/jingtuwujingyilun-feed/main/16.mp3" length="35577346" type="audio/mpeg"/>
       <itunes:author>真觉</itunes:author>
       <itunes:duration>29:38</itunes:duration>
       <itunes:episode>16</itunes:episode>
@@ -210,7 +210,7 @@
       <description>佛说观无量寿佛经上品上生章 真觉读诵。读诵：真觉。</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">jingtu-wujing-yilun-ep15</guid>
-      <enclosure url="https://ys-C.ysepan.com/v0/liangbaosuo/Aulgr4CAAwgQCkAm2fiKs/y8yPCghDUTI1MDQwNQgyMjAwNDkuMAgalCdl/15.mp3" length="3975452" type="audio/mpeg"/>
+      <enclosure url="https://raw.githubusercontent.com/liangchuanqing/jingtuwujingyilun-feed/main/15.mp3" length="3975452" type="audio/mpeg"/>
       <itunes:author>真觉</itunes:author>
       <itunes:duration>3:18</itunes:duration>
       <itunes:episode>15</itunes:episode>
@@ -221,7 +221,7 @@
       <description>佛说阿弥陀经 真觉读诵。读诵：真觉。</description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">jingtu-wujing-yilun-ep14</guid>
-      <enclosure url="https://ys-C.ysepan.com/v0/liangbaosuo/Aulgr4CAAwgQCkAm2fiKs/zMyPCghDUjI1MDQwNQgyMjAwNTIuMQZXnDyF/14.mp3" length="10467403" type="audio/mpeg"/>
+      <enclosure url="https://raw.githubusercontent.com/liangchuanqing/jingtuwujingyilun-feed/main/14.mp3" length="10467403" type="audio/mpeg"/>
       <itunes:author>真觉</itunes:author>
       <itunes:duration>8:43</itunes:duration>
       <itunes:episode>14</itunes:episode>
@@ -232,7 +232,7 @@
       <description>晚课：佛说大乘无量寿庄严清净平等觉经32-37品 真觉读诵。读诵：真觉。</description>
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">jingtu-wujing-yilun-ep13</guid>
-      <enclosure url="https://ys-C.ysepan.com/v0/liangbaosuo/Aulgr4CAAwgQCkAm2fiKs/zcyPCghDUTI1MDQwNQgyMjAwNTcuMgafycRo/13.mp3" length="15390440" type="audio/mpeg"/>
+      <enclosure url="https://raw.githubusercontent.com/liangchuanqing/jingtuwujingyilun-feed/main/13.mp3" length="15390440" type="audio/mpeg"/>
       <itunes:author>真觉</itunes:author>
       <itunes:duration>12:49</itunes:duration>
       <itunes:episode>13</itunes:episode>
@@ -243,7 +243,7 @@
       <description>早课：佛说大乘无量寿庄严清净平等觉经四十八愿章 真觉读诵。读诵：真觉。</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">jingtu-wujing-yilun-ep12</guid>
-      <enclosure url="https://ys-C.ysepan.com/v0/liangbaosuo/Aulgr4CAAwgQCkAm2fiKs/zsyPCghDUTI1MDQwNQcyMjAxMy4z3n_lO8/12.mp3" length="10017574" type="audio/mpeg"/>
+      <enclosure url="https://raw.githubusercontent.com/liangchuanqing/jingtuwujingyilun-feed/main/12.mp3" length="10017574" type="audio/mpeg"/>
       <itunes:author>真觉</itunes:author>
       <itunes:duration>8:20</itunes:duration>
       <itunes:episode>12</itunes:episode>
@@ -254,7 +254,7 @@
       <description>佛说大乘无量寿庄严清净平等觉经 真觉读诵。读诵：真觉。</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">jingtu-wujing-yilun-ep11</guid>
-      <enclosure url="https://ys-E.ysepan.com/v0/liangbaosuo/Aulgr4CAAwgQCkAm2fiKs/r6a4CghFTTI2MDUxNggxMDMwNC4yMwuZ-Ufp/11.mp3" length="25819424" type="audio/mpeg"/>
+      <enclosure url="https://raw.githubusercontent.com/liangchuanqing/jingtuwujingyilun-feed/main/11.mp3" length="25819424" type="audio/mpeg"/>
       <itunes:author>真觉</itunes:author>
       <itunes:duration>1:01:28</itunes:duration>
       <itunes:episode>11</itunes:episode>
@@ -265,7 +265,7 @@
       <description>佛说大乘无量寿庄严清净平等觉经 真觉读诵。读诵：真觉。</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">jingtu-wujing-yilun-ep10</guid>
-      <enclosure url="https://ys-E.ysepan.com/v0/liangbaosuo/Aulgr4CAAwgQCkAm2fiKs/rqa4CghFTTI2MDUxNgkxMDI5NTguMjIQwQT2l/10.mp3" length="38339474" type="audio/mpeg"/>
+      <enclosure url="https://raw.githubusercontent.com/liangchuanqing/jingtuwujingyilun-feed/main/10.mp3" length="38339474" type="audio/mpeg"/>
       <itunes:author>真觉</itunes:author>
       <itunes:duration>1:31:16</itunes:duration>
       <itunes:episode>10</itunes:episode>
@@ -276,7 +276,7 @@
       <description>佛说大乘无量寿庄严清净平等觉经 真妙读诵。读诵：真妙。</description>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">jingtu-wujing-yilun-ep09</guid>
-      <enclosure url="https://ys-E.ysepan.com/v0/liangbaosuo/Aulgr4CAAwgQCkAm2fiKs/08yPCghFSTI1MDQwNQkyMjA2MjIuMzESy94NH/09.mp3" length="26786094" type="audio/mpeg"/>
+      <enclosure url="https://raw.githubusercontent.com/liangchuanqing/jingtuwujingyilun-feed/main/09.mp3" length="26786094" type="audio/mpeg"/>
       <itunes:author>真妙</itunes:author>
       <itunes:duration>1:03:46</itunes:duration>
       <itunes:episode>9</itunes:episode>
@@ -287,7 +287,7 @@
       <description>御制无量寿佛赞 真觉读诵。读诵：真觉。</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">jingtu-wujing-yilun-ep08</guid>
-      <enclosure url="https://ys-E.ysepan.com/v0/liangbaosuo/Aulgr4CAAwgQCkAm2fiKs/1MyPCghFSjI1MDQwNQkyMjA2MzMuMzMFDUzGM/08.mp3" length="3744007" type="audio/mpeg"/>
+      <enclosure url="https://raw.githubusercontent.com/liangchuanqing/jingtuwujingyilun-feed/main/08.mp3" length="3744007" type="audio/mpeg"/>
       <itunes:author>真觉</itunes:author>
       <itunes:duration>3:07</itunes:duration>
       <itunes:episode>8</itunes:episode>
@@ -298,7 +298,7 @@
       <description>净土五经重刊序 真觉读诵。读诵：真觉。</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">jingtu-wujing-yilun-ep07</guid>
-      <enclosure url="https://ys-E.ysepan.com/v0/liangbaosuo/Aulgr4CAAwgQCkAm2fiKs/1cyPCghFSjI1MDQwNQkyMjA2MzkuMzQlx6yqo/07.mp3" length="6808170" type="audio/mpeg"/>
+      <enclosure url="https://raw.githubusercontent.com/liangchuanqing/jingtuwujingyilun-feed/main/07.mp3" length="6808170" type="audio/mpeg"/>
       <itunes:author>真觉</itunes:author>
       <itunes:duration>5:40</itunes:duration>
       <itunes:episode>7</itunes:episode>
@@ -309,7 +309,7 @@
       <description>印光大师开示 真觉读诵。读诵：真觉。</description>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">jingtu-wujing-yilun-ep06</guid>
-      <enclosure url="https://ys-E.ysepan.com/v0/liangbaosuo/Aulgr4CAAwgQCkAm2fiKs/1syPCghFSTI1MDQwNQkyMjA2NDQuMzU6GP6yz/06.mp3" length="1611370" type="audio/mpeg"/>
+      <enclosure url="https://raw.githubusercontent.com/liangchuanqing/jingtuwujingyilun-feed/main/06.mp3" length="1611370" type="audio/mpeg"/>
       <itunes:author>真觉</itunes:author>
       <itunes:duration>1:20</itunes:duration>
       <itunes:episode>6</itunes:episode>
@@ -320,7 +320,7 @@
       <description>印光大师开示 真觉读诵。读诵：真觉。</description>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">jingtu-wujing-yilun-ep05</guid>
-      <enclosure url="https://ys-E.ysepan.com/v0/liangbaosuo/Aulgr4CAAwgQCkAm2fiKs/18yPCghFSTI1MDQwNQkyMjA2NTAuMzYeeqMjt/05.mp3" length="1201770" type="audio/mpeg"/>
+      <enclosure url="https://raw.githubusercontent.com/liangchuanqing/jingtuwujingyilun-feed/main/05.mp3" length="1201770" type="audio/mpeg"/>
       <itunes:author>真觉</itunes:author>
       <itunes:duration>1:00</itunes:duration>
       <itunes:episode>5</itunes:episode>
@@ -331,7 +331,7 @@
       <description>阿弥陀佛（一口气十念）。读诵：真觉。</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">jingtu-wujing-yilun-ep04</guid>
-      <enclosure url="https://ys-E.ysepan.com/v0/liangbaosuo/Aulgr4CAAwgQCkAm2fiKs/2MyPCghFSjI1MDQwNQkyMjA2NTUuMzcZZ8un0/04.mp3" length="884367" type="audio/mpeg"/>
+      <enclosure url="https://raw.githubusercontent.com/liangchuanqing/jingtuwujingyilun-feed/main/04.mp3" length="884367" type="audio/mpeg"/>
       <itunes:author>真觉</itunes:author>
       <itunes:duration>00:00:00</itunes:duration>
       <itunes:episode>4</itunes:episode>
@@ -342,7 +342,7 @@
       <description>南无阿弥陀佛（十念法三三四）。读诵：真觉。</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">jingtu-wujing-yilun-ep03</guid>
-      <enclosure url="https://ys-E.ysepan.com/v0/liangbaosuo/Aulgr4CAAwgQCkAm2fiKs/2cyPCghFSjI1MDQwNQkyMjA2NTkuMzgQFuJRs/03.mp3" length="571498" type="audio/mpeg"/>
+      <enclosure url="https://raw.githubusercontent.com/liangchuanqing/jingtuwujingyilun-feed/main/03.mp3" length="571498" type="audio/mpeg"/>
       <itunes:author>真觉</itunes:author>
       <itunes:duration>00:00:00</itunes:duration>
       <itunes:episode>3</itunes:episode>
@@ -353,7 +353,7 @@
       <description>阿弥陀佛（四字念佛中速）。读诵：真觉。</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">jingtu-wujing-yilun-ep02</guid>
-      <enclosure url="https://ys-E.ysepan.com/v0/liangbaosuo/Aulgr4CAAwgQCkAm2fiKs/2syPCghFSTI1MDQwNQgyMjA3Mi4zOQfRBS6r/02.mp3" length="765144" type="audio/mpeg"/>
+      <enclosure url="https://raw.githubusercontent.com/liangchuanqing/jingtuwujingyilun-feed/main/02.mp3" length="765144" type="audio/mpeg"/>
       <itunes:author>真觉</itunes:author>
       <itunes:duration>00:00:00</itunes:duration>
       <itunes:episode>2</itunes:episode>
@@ -364,7 +364,7 @@
       <description>南无阿弥陀佛（六字念佛中速）。读诵：真觉。</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">jingtu-wujing-yilun-ep01</guid>
-      <enclosure url="https://ys-E.ysepan.com/v0/liangbaosuo/Aulgr4CAAwgQCkAm2fiKs/28yPCghFSTI1MDQwNQgyMjA3NC40MA_kXOvM/01.mp3" length="444778" type="audio/mpeg"/>
+      <enclosure url="https://raw.githubusercontent.com/liangchuanqing/jingtuwujingyilun-feed/main/01.mp3" length="444778" type="audio/mpeg"/>
       <itunes:author>真觉</itunes:author>
       <itunes:duration>00:00:00</itunes:duration>
       <itunes:episode>1</itunes:episode>
